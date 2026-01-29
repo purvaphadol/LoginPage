@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log In</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Login Page</h1>
+      <form id="myForm" action="" method="post" onsubmit="">
+        <label for="email">Email Address *</label>
+        <div class="email">
+          <img class="icon" src="./Pictures/mail.png" alt="mail" />
+          <input type="email" name="email" id="email" required /> <br />
+        </div>
+        <label for="pass">Password *</label>
+        <div class="password">
+          <img class="icon" src="./Pictures/lock.png" alt="lock" />
+          <input type="password" name="pass" id="pass" required /> <br />
+          <!-- <img class="icon" src="./Pictures/visibility.png" alt="visibility" /> -->
+        </div>
+
+        <button class="logBtn" type="submit">LOG IN</button> <br />
+        <!-- <div class="forget"><a href="">Forgot your password?</a> <br /></div> -->
+        <!-- <p class="para">New User?</p>
+        <button class="btn2" type="submit">REGISTER HERE</button> <br /> -->
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

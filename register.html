@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Sign Up</h1>
+      <form action="" id="regForm" method="post">
+        <label for="name">Name *</label>
+        <div class="name">
+          <img class="icon" src="./Pictures/person.png" alt="lock" />
+          <input type="txt" name="name" id="name" required /> <br />
+        </div>
+
+        <label for="email">Email Address *</label>
+        <div class="email">
+          <img class="icon" src="./Pictures/mail.png" alt="mail" />
+          <input type="email" name="email" id="email" required /> <br />
+        </div>
+
+        <label for="gender">Gender *</label>
+        <div class="gender">
+          <img class="icon" src="./Pictures/person.png" alt="mail" />
+          <input type="text" name="gender" id="gender" required /> <br />
+        </div>
+
+        <button class="regBtn" type="submit">REGISTER</button> <br />
+      </form>
+    </div>
+
+    <script src="user.js"></script>
+  </body>
+</html>
